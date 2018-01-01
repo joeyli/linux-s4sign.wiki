@@ -1,4 +1,4 @@
-New patches are pushed to s4sign-hmac-v3-v4.15-rc4.
+New patches are pushed to [s4sign-hmac-v3-v4.15-rc4](https://github.com/joeyli/linux-s4sign/tree/s4sign-hmac-v3-v4.15-rc4).
 
 Next steps:
 
