@@ -3,7 +3,7 @@ New patches are pushed to s4sign-hmac-v3-v4.15-rc4.
 Next steps:
 
 - Using encrypted key in hibernation signature verification.
-  [PM / hibernate: proof of concept for using encrypted key as the signing key](https://github.com/joeyli/linux-s4sign/commit/c2ec5082c211d957b977141d2e862e9dc06d5067)
+  - [PM / hibernate: proof of concept for using encrypted key as the signing key](https://github.com/joeyli/linux-s4sign/commit/c2ec5082c211d957b977141d2e862e9dc06d5067)
 
 - EFI secret key adapts to keyring as a trusted key or master key.
 
