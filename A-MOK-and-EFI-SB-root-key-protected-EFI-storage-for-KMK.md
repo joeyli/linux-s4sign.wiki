@@ -6,7 +6,7 @@ This topic is derived from hibernate signature verification project. In the hibe
 The hibernate signature verification direct uses the secret key (is named EFI SB root key in this article) as the HMAC key to sign the snapshot image. I think that we can extend this key with MOK to create a key storage in EFI NVRAM for KMK (Kernel Master Key) and encrypted key.
 
 
-The benefit for protecting keys in EFI boot time environment
+The benefit for protecting KMK in EFI boot time environment
 --------------------------------------------------------------------------------
 A key storage base on EFI boot service variable can be used to break away initrd. At least we do not to keep the secret key in userland.
 
