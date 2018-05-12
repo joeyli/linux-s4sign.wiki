@@ -3,6 +3,7 @@ This is the home page for developing hibernation encryption and authentication i
 TODO:
 - Hibernation snapshot encryption:
     - Using AES to encrypt data pages in snapshot image. [WIP]
+      [draft patch for snapshot encryption](https://github.com/joeyli/linux-s4sign/commit/6a9a0113bb221c036ebd0f6321b7191283fe4929)
 - Adapt to key retention service: 
   Using the KMK (Kernel Master Key) in keyring to create encrypted key for encryption and authentication.
     - Kernel: Using KMK and Encrypted-key in kernel, put the encrypted key to snapshot header [WIP]
