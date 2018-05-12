@@ -12,6 +12,7 @@ TODO:
         - Rescue mechanism: EFI KMK may lost when firmware update or firmware recovery.
 
 Current Result:
+
 [Hibernation snapshot verification HMAC edition 20171221](https://github.com/joeyli/linux-s4sign/wiki/Hibernation-snapshot-verification-HMAC-edition-20171221)
 
 [Signature verification of hibernate snapshot v3 2013](https://github.com/joeyli/linux-s4sign/wiki/Signature-verification-of-hibernate-snapshot-v3) 
