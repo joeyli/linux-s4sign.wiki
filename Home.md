@@ -13,7 +13,7 @@ TODO:
     - EFI KMK: Using EFI boot variable to keep/reload 64 bytes KMK
         - Rescue mechanism: EFI KMK may lost when firmware update or firmware recovery.
             - Using the public key in kernel strusted keyring (e.g. embedded key or MOK) to encrypt the EFI Root Key for user backup.
-            - The backup ERK can only be used by rescue mode.
+            - The backup ERK envelope can only be used for rescue mode.
 
 Current Result:
 
